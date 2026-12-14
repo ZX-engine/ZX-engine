@@ -17,7 +17,7 @@ I build software from the ground up, focusing on computational efficiency, intel
 
 ## Featured Project
 
-ZOE — Memory-bounded local AI inference runtime.
+[ZOE](https://github.com/ZX-engine/zoe) — Memory-bounded local AI inference runtime written in Rust, focused on GGUF models, tensor streaming, and resource-constrained hardware.
 
 ## Engineering Philosophy
 
